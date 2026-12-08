@@ -1,0 +1,9 @@
+{
+  "name": "cache-meter",
+  "version": "0.1.0",
+  "description": "Band above the prompt: prompt-cache countdown, hit rate and what a cold send re-writes",
+  "author": {
+    "name": "patron93"
+  },
+  "types": "./types/index.d.ts"
+}

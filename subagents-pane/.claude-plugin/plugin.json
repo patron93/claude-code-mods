@@ -1,0 +1,9 @@
+{
+  "name": "subagents-pane",
+  "version": "0.1.0",
+  "description": "Side pane listing every subagent: model, tokens, estimated cost, run time",
+  "author": {
+    "name": "patron93"
+  },
+  "types": "./types/index.d.ts"
+}

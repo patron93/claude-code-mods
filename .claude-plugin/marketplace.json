@@ -1,0 +1,21 @@
+{
+  "name": "patron93-mods",
+  "owner": {
+    "name": "patron93"
+  },
+  "metadata": {
+    "description": "Claude Code mods: a subagents side pane and a prompt-cache meter"
+  },
+  "plugins": [
+    {
+      "name": "subagents-pane",
+      "source": "./subagents-pane",
+      "description": "Side pane listing every subagent: model, tokens, estimated cost, run time, answer preview and stop"
+    },
+    {
+      "name": "cache-meter",
+      "source": "./cache-meter",
+      "description": "One line above the prompt: prompt-cache countdown, hit rate and what a cold send re-writes"
+    }
+  ]
+}
